@@ -94,7 +94,7 @@ async function main() {
   console.log('\n--- Creating agent structure ---');
 
   const agents = tier === '1'
-    ? [{ name: eaName, slug: 'assistant', template: 'base-ea.md' }]
+    ? [{ name: eaName, slug: 'assistant', template: 'base-single-assistant.md' }]
     : [
         { name: directorName, slug: directorName.toLowerCase(), template: 'base-director.md' },
         { name: eaName, slug: eaName.toLowerCase(), template: 'base-ea.md' },
@@ -164,8 +164,11 @@ function getSpecialistTemplate(industry) {
     'coaching': 'specialists/coaching.md',
     'creative': 'specialists/creative.md',
     'sales': 'specialists/sales.md',
-    'ecommerce': 'specialists/sales.md',
-    'agency': 'specialists/creative.md',
+    'ecommerce': 'specialists/ecommerce.md',
+    'agency': 'specialists/operations.md',
+    'hr': 'specialists/hr.md',
+    'operations': 'specialists/operations.md',
+    'professional': 'specialists/coaching.md',
   };
   return map[industry.toLowerCase()] || 'specialists/coaching.md';
 }
