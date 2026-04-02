@@ -9,6 +9,9 @@
   "scripts": {
     "setup": "node setup-wizard.js",
     "test": "node tests/test-suite.js",
+    "test:security": "node tests/security-scan.js",
+    "test:templates": "node tests/template-validator.js",
+    "test:all": "node tests/template-validator.js && node tests/test-suite.js && node tests/security-scan.js",
     "heartbeat": "node health/heartbeat.js"
   },
   "author": "Jack William — Dojo Creators Club",
