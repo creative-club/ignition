@@ -1,0 +1,16 @@
+{
+  "name": "dojo-agent-starter",
+  "version": "1.0.0",
+  "description": "Setup wizard for installing AI agent teams on client machines",
+  "main": "setup-wizard.js",
+  "bin": {
+    "dojo-setup": "./setup-wizard.js"
+  },
+  "scripts": {
+    "setup": "node setup-wizard.js",
+    "test": "node tests/test-suite.js",
+    "heartbeat": "node health/heartbeat.js"
+  },
+  "author": "Jack William — Dojo Creators Club",
+  "license": "PRIVATE"
+}
